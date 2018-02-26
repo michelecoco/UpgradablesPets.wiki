@@ -1,0 +1,1 @@
+[Changelog](https://www.spigotmc.org/resources/46406/updates) on spigotmc
