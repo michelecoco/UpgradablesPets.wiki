@@ -1,0 +1,51 @@
+# UpgradablesPets Placeholders
+
+Require [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed
+
+
+***
+
+If you are using a MVdW plugin (like FeatherBoard) you have different placeholders:
+```
+{placeholderapi_*}
+
+* = placeholder without '%'
+
+Example:
+{placeholderapi_upgradablespets_has_a_pet}
+
+```
+
+***
+
+## Placeholders
+```
+%upgradablespets_has_a_pet%
+'True' if the player owns a pet.
+
+%upgradablespets_pet_level%
+The pet level.
+
+%upgradablespets_pet_name%
+The pet display name.
+
+%upgradablespets_pet_max_health_level%
+The pet max health level.
+
+%upgradablespets_pet_max_health_value%
+The pet max health points.
+
+%upgradablespets_pet_is_dead%
+'True' if the pet is dead.
+
+%upgradablespets_pet_is_away%
+'True' if the pet is away.
+
+%upgradablespets_pet_purchase_date%
+The purchase date. (The Date format can be set in the config.yml).
+
+```
+
+You can set _'true'_ and _'false'_ values in the lang.yml (_PlaceholdersHook_).
+
+If you use these placeholders and the player doesn't own a pet it will be displayed an empty string.
