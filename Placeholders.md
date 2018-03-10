@@ -44,6 +44,9 @@ The pet max health points.
 %upgradablespets_pet_purchase_date%
 The purchase date. (The Date format can be set in the config.yml).
 
+%total_pet_cost%
+The amount of money spent for pet purchase and upgrades.
+
 ```
 
 You can set _'true'_ and _'false'_ values in the lang.yml (_PlaceholdersHook_).
