@@ -17,7 +17,7 @@ Sign format example:
 If you did everything correctly the sign will change in a pet sign and will looks like:
 ![](https://i.imgur.com/CzEeLD9.png)
 
-This is the default appearance, continue reading to discover how to change customize it.
+This is the default appearance, keep reading to discover how to change customize it.
 
 
 ***
@@ -41,7 +41,12 @@ You can edit signs from the [lang.yml](https://github.com/SpaicyGaming/Upgradabl
 
 ### **E:**  When I click on the sign I get a message in the console saying the sign does not have a valid pet type.
 There are two options:
-* Wiki not finished, still writing this page...
+The plugin get the pet type from the display name on the second sign's line.
+There are two options:
+* You changed the pet's display name in the config.yml after the sign was created.
+* The display name specified in the config.yml is too long and the sign does not contains all of it.
 
+***
+Do you still have questions? Feel free to [create a new issue](https://github.com/SpaicyGaming/UpgradablesPets/issues/new)!
 
 
