@@ -1,4 +1,4 @@
-# Purchase Pet Signs (Feature not released yet)
+# Purchase Pet Signs
 
 ***
 ## How to place a sign?
