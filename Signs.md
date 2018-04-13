@@ -4,9 +4,7 @@
 ## How to place a sign?
 1. Write "[UpgrPets]"on the first line.
 2. Write the pet type on the second line
-    * You can find pet types in your config.yml under the "PetsCost" section. Pet types are not case sensitives.
-    * Example:
-    * ![pet types](https://i.imgur.com/3VDB7ig.png)
+    * [Where can I find them?](https://github.com/SpaicyGaming/UpgradablesPets/wiki/_new#where-can-i-find-them)
 3. Save the sign.
 
 Sign format example:
