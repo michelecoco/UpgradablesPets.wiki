@@ -48,7 +48,7 @@ The purchase date. (The Date format can be set in the config.yml).
 The amount of money spent for pet purchase and upgrades.
 
 ```
-
+### **NOTE:**
 You can set _'true'_ and _'false'_ values in the lang.yml (_PlaceholdersHook_).
 
 If you use these placeholders and the player doesn't own a pet it will be displayed an empty string.
