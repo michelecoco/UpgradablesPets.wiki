@@ -29,6 +29,9 @@ The pet level.
 %upgradablespets_pet_name%
 The pet display name.
 
+%upgradablespets_pet_name_default%
+The default pet display name from the config.yml (even if the player changed it)
+
 %upgradablespets_pet_max_health_level%
 The pet max health level.
 
