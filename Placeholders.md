@@ -18,7 +18,7 @@ Example:
 
 ***
 
-## Placeholders
+## General Placeholders
 ```
 %upgradablespets_has_a_pet%
 'True' if the player owns a pet.
@@ -51,6 +51,20 @@ The purchase date. (The Date format can be set in the config.yml).
 The amount of money spent for pet purchase and upgrades.
 
 ```
+
+### Effects Placeholders
+
+```
+%upgradablespets_EFFECTNAME_effect_level%
+The level of that effect
+
+Just replace EFFECTNAME with the name of the effect (doesn't have to be uppercase)
+
+Example:
+%upgradablespets_speed_effect_level%
+
+```
+
 ### **NOTE:**
 You can set _'true'_ and _'false'_ values in the lang.yml (_PlaceholdersHook_).
 
