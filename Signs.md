@@ -22,7 +22,7 @@ This is the default appearance, keep reading to discover how to change customize
 # Common "Errors"/Questions
 
 
-### **E**  The plugin does not allow me to place the sign.
+### **E:**  The plugin does not allow me to place the sign.
 Be sure you have the permission '_upgradablespets.placesign_'.
 
 ***
