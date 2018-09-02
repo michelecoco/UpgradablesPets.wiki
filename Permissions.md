@@ -13,4 +13,5 @@
 | upgradablespets.cmd.rename.bypassbl | Ability to use blacklisted words (specified in the configuration file) in pet's name                                  |
 | upgradablespets.cmd.forcerespawn    | Ability to execute "/pet forcerespawn" instantly respawn the pet ignoring the respawn cooldown                        |
 | upgradablespets.sign.place          | Allow to place "buy pet" signs                                                                                        |
+| upgradablespets.sign.break          | Allow to break"buy pet" signs                                                                                         |
 | upgradablespets.notifyupdate        | Get notified on join if there is an available update                                                                  |
