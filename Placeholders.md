@@ -38,6 +38,9 @@ The pet max health level.
 %upgradablespets_pet_max_health_value%
 The pet max health points.
 
+%upgradablespets_pet_current_health%
+The pet current health (0 if dead).
+
 %upgradablespets_pet_is_dead%
 'True' if the pet is dead.
 
