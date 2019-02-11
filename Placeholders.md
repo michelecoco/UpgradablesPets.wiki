@@ -5,7 +5,7 @@ Require [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed
 
 ***
 
-If you are using a MVdW plugin (like FeatherBoard) you have different placeholders:
+If you are using an MVdW plugin (like FeatherBoard) you have different placeholders:
 ```
 {placeholderapi_*}
 
@@ -51,7 +51,10 @@ The pet current health (0 if dead).
 The purchase date. (The Date format can be set in the config.yml).
 
 %upgradablespets_total_pet_cost%
-The amount of money spent for pet purchase and upgrades.
+The amount of money spent on pet purchase and upgrades.
+
+%upgradablespets_pets_count%
+The number of pets currently on the server.
 
 ```
 
