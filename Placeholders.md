@@ -53,6 +53,9 @@ The purchase date. (The Date format can be set in the config.yml).
 %upgradablespets_total_pet_cost%
 The amount of money spent on pet purchase and upgrades.
 
+%upgradablespets_total_pet_cost_format%
+The amount of money, formatted with commas, spent on pet purchase and upgrades.
+
 %upgradablespets_pets_count%
 The number of pets currently on the server.
 
