@@ -5,7 +5,7 @@
 | 1  | upgradablespets.staff                   | Display staff commands in the help menu                                                        |
 | 2  | upgradablespets.cmd.delete.own          | Ability to execute "/pet delete" command to delete own pet                                     |
 | 3  | upgradablespets.cmd.delete.other        | Ability to execute "/pet delete [player]" command to delete someone else's pet                 |
-| 4  | upgradablespets.cmd.cahnge              | Ability to execute "/pet change" command to change own pet type                                |
+| 4  | upgradablespets.cmd.change              | Ability to execute "/pet change" command to change own pet type                                |
 | 5  | upgradablespets.cmd.kill                | Ability to execute "/pet kill [player]" command to kill player's pet                           |
 | 6  | upgradablespets.cmd.killall             | Ability to execute "/pet killall" command to kill all online pets                              |
 | 7  | upgradablespets.cmd.despawnall          | Ability to execute "/pet despawnall" command to despawn all online pets                        |
