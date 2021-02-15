@@ -39,7 +39,7 @@ The pet max health level.
 The pet max health points.
 
 %upgradablespets_pet_current_health%
-The pet current health (0 if dead).
+The pet's current health (0 if dead).
 
 %upgradablespets_pet_is_dead%
 'True' if the pet is dead.
@@ -51,13 +51,19 @@ The pet current health (0 if dead).
 The purchase date. (The Date format can be set in the config.yml).
 
 %upgradablespets_total_pet_cost%
-The amount of money spent on pet purchase and upgrades.
+The amount of money spent on pet purchases and upgrades.
 
 %upgradablespets_total_pet_cost_format%
-The amount of money, formatted with commas, spent on pet purchase and upgrades.
+The amount of money, formatted with commas, spent on pet purchases and upgrades.
 
 %upgradablespets_pets_count%
 The number of pets currently on the server.
+
+%upgradablespets_pet_type_changes_count%
+The number of times the player has changed his pet type.
+
+%upgradablespets_pet_type_changes_left%
+The number of times the player is allowed to re-change his pet type.
 
 ```
 
